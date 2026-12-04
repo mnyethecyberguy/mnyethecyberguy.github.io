@@ -1,6 +1,6 @@
 ---
-draft: true
-date: 
+# draft: true
+date:
   created: 2025-08-08
   updated: 2025-08-08
 authors:
