@@ -79,3 +79,7 @@ body::after {
     margin-right: 0;
     display: block;
 }
+
+footer {
+    visibility: hidden;
+}

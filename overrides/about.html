@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block styles %}
+  {{ super() }}
+  <link rel="stylesheet" href="../assets/stylesheets/zen-index.css">
+{% endblock %}
+
+<!-- Hero block content -->
+{% block hero %} 
+  <div class="mdx-hero" id="hero"></div>
+  <div class="mdx-teaser">
+    <div class="md-typeset md-grid">
+      <h1>Michael Nye</h1>
+      <p>Cloud Security, Security Architecture, Agentic AI, and Data Analytics</p>
+    </div>
+  </div>
+{% endblock %}

@@ -1,3 +1,6 @@
+# Zensical site files
+/site/*
+
 # macOS files #
 ###############
 .DS_Store

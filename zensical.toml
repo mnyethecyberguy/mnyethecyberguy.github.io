@@ -17,6 +17,7 @@ nav = [
     { "Zero Trust Architecture" = "zerotrust/zta.md" },
     { "Zero Trust Network Access (ZTNA)" = "zerotrust/ztna.md" },
     { "Zero Trust Maturity" = "zerotrust/zt-maturity.md" },
+    { "Zero Trust Protect Surface" = "zerotrust/zt-protect-surface.md" },
     { "Defining Zero Trust" = "zerotrust/zt-defined.md" },
   ] },
   { "Data Science" = [
