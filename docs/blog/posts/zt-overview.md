@@ -1,8 +1,6 @@
 ---
 #draft: true
-date:
-  created: 2024-10-15
-  updated: 2025-07-27
+date: 2024-10-15
 authors:
   - mnye
 categories:
