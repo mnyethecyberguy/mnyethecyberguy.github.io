@@ -1,13 +1,13 @@
 [project]
 site_name = "Bitwyze Cloud Security"
-site_url = "https://mnyethecyberguy.github.io/zen-dev/"
+site_url = "https://mnyethecyberguy.github.io/mnyethecyberguy.github.io/"
 site_description = "Cloud Security, Security Architecture, Agentic AI, and Data Analytics"
 site_author = "Michael Nye"
 copyright = "Copyright &copy; 2026 Michael Nye"
 site_dir = "site"
 
-repo_url = "https://github.com/mnyethecyberguy/zen-dev"
-repo_name = "mnyethecyberguy/zen-dev"
+repo_url = "https://github.com/mnyethecyberguy/mnyethecyberguy.github.io"
+repo_name = "mnyethecyberguy/mnyethecyberguy.github.io"
 # edit_uri = "edit/main/docs/"
 
 nav = [
