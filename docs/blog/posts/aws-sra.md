@@ -1,8 +1,6 @@
 ---
 # draft: true
-date:
-  created: 2025-08-08
-  updated: 2025-08-09
+date: 2025-08-01
 authors:
   - mnye
 categories:
