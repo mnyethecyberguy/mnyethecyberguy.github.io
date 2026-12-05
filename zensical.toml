@@ -11,6 +11,9 @@ repo_url = "https://github.com/mnyethecyberguy/mnyethecyberguy.github.io"
 repo_name = "mnyethecyberguy/mnyethecyberguy.github.io"
 # edit_uri = "edit/main/docs/"
 
+############################
+# NAVIGATION
+############################
 nav = [
   { "Home" = "index.md" },
   { "Blog" = ["blog/index.md"] },
@@ -55,6 +58,9 @@ nav = [
 extra_css = ["assets/stylesheets/extra.css"]
 extra_javascript = ["assets/javascripts/extra.js"]
 
+############################
+# THEME
+############################
 [project.theme]
 # variant = "classic"
 custom_dir = "overrides"
@@ -90,7 +96,12 @@ features = [
   # "toc.integrate",
 ]
 
+# Enable blog plugin
 [project.plugins.blog]
+
+# Hide generator notice
+[project.extra]
+generator = false
 
 # [project.theme.icon]
 # logo = "lucide/smile"
@@ -99,6 +110,7 @@ features = [
 # text = "Inter"
 # code = "Jetbrains Mono"
 
+# Setting palette to slate
 [project.theme.palette]
 scheme = "slate"
 
@@ -120,6 +132,9 @@ scheme = "slate"
 # toggle.icon = "lucide/moon"
 # toggle.name = "Switch to system preference"
 
+############################
+# Social icon links
+############################
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/mnyethecyberguy"
