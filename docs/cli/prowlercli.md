@@ -1,3 +1,9 @@
+---
+icon: zen/prowler-logo-p
+tags:
+  - Prowler
+---
+
 # Prowler CLI Cheat Sheet
 
 ## General Commands

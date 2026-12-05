@@ -44,6 +44,7 @@ nav = [
     { "jq CLI" = "cli/jqcli.md" },
     { "WSL CLI" = "cli/wslcli.md" },
     { "Data Science & AI" = "cli/dspycli.md" },
+    { "Prowler CLI" = "cli/prowlercli.md" },
   ] },
   { "Resources" = [
     { "Zero Trust" = "resources/zero-trust.md" },
