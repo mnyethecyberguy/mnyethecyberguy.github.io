@@ -1,3 +1,10 @@
+---
+icon: lucide/chart-candlestick
+tags:
+  - Data Science
+  - Python
+---
+
 # Visualization
 
 Data visualization is the use of visual representations to enhance our understanding of data, facilitate hypothesis building and decision making, and, more importantly, communicate our analysis findings. Therefore, data visualization is an essential skill for a data scientist. This post focuses on accurately summarizing data and reporting findings using Matplotlib and Pandas plots.

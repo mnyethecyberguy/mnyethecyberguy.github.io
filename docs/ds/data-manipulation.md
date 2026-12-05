@@ -2,6 +2,7 @@
 icon: lucide/blocks
 tags:
   - Data Science
+  - Python
 ---
 
 # Data Manipulation
