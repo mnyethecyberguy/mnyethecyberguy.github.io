@@ -47,6 +47,13 @@ body::after {
 #zen-home-myname {
     font-size: 2.5em;
     font-weight: 400;
+    margin-block-end: 0.25em;
+}
+
+#zen-home-creds {
+    font-size: 0.6rem;
+    margin-block-start: 0.5em;
+    margin-block-end: 1.25em;
 }
 
 #zen-home-socials {
@@ -80,9 +87,6 @@ body::after {
     display: block;
 }
 
-h1 {
-    margin-block-end: 0.25em;
-}
 
 footer {
     visibility: hidden;

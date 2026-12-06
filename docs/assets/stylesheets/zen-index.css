@@ -33,7 +33,6 @@ body::after {
     position: absolute;
     width: 100%;
     z-index: 3;
-    
 }
 
 .mdx-teaser .md-grid {
@@ -107,16 +106,6 @@ body::after {
     .mdx-teaser p {
         font-size: 14px
     }
-}
-
-/*
-[data-md-color-scheme="slate"] {
-  --md-default-bg-color--light: blue; 
-}
-*/
-
-.md-header {
-    background-color: #4051b5;
 }
 
 footer {
