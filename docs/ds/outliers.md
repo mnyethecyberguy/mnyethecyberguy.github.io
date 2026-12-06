@@ -1,5 +1,5 @@
 ---
-icon: zen/outlier
+icon: zen/outlier-solid
 tags:
   - Data Science
   - Python

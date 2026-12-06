@@ -1,5 +1,5 @@
 ---
-icon: lucide/file-question-mark
+icon: lucide/chart-bell-curve
 tags:
   - Data Science
   - Python

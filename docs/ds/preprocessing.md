@@ -1,5 +1,5 @@
 ---
-icon: lucide/database-cog
+icon: zen/data-preprocessing
 tags:
   - Data Science
   - Python

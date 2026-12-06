@@ -7,6 +7,8 @@ tags:
 
 # Data Science & AI
 
+This section introduces the basic concepts about Artificial Intelligence, Machine Learning, and Data Mining. 
+
 ## Artificial Intelligence
 
 Artificial Intelligence (AI) is a part of our daily lives, whether we recognize it or not. When we use navigation apps, order products online, or use our phones, we interact with AI. AI makes our day go easier, allows companies to be more efficient, accelerates new medicine development, improves the safety and security of our critical infrastructures, entertains us with video games, but also makes many of us uneasy about the future.
