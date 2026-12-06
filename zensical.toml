@@ -25,8 +25,16 @@ nav = [
     { "Defining Zero Trust" = "zerotrust/zt-defined.md" },
   ] },
   { "Data Science" = [
-    { "Data Science & AI" = "ds/ds-ai.md" },
-    { "Data Manipulation" = "ds/data-manipulation.md" },
+    { "Data Science & AI" = [
+      { "Artificial Intelligence" = "ds/ds-ai.md" },
+      { "Machine Learning" = "ds/ml.md" },
+      { "Data Mining" = "ds/data-mining.md" },
+    ] },
+    { "Data Manipulation" = [
+      { "Data Manipulation" = "ds/data-manipulation.md" },
+      { "Dataframes" = "ds/dataframes.md" },
+      { "Reading CSV Files" = "ds/csv.md" },
+    ] },
     { "Visualization" = "ds/visualization.md" },
     { "Preprocessing" = "ds/preprocessing.md" },
     { "Clustering" = "ds/clustering.md" },
