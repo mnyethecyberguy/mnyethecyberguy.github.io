@@ -1,6 +1,9 @@
 # Zensical site files
 /site/*
 
+# Ignore Windows Zone.Identifier metadata files
+*:Zone.Identifier
+
 # macOS files #
 ###############
 .DS_Store

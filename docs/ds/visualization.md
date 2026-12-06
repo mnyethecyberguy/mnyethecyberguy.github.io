@@ -1,5 +1,5 @@
 ---
-icon: lucide/chart-candlestick
+icon: lucide/presentation
 tags:
   - Data Science
   - Python
