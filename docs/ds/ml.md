@@ -88,10 +88,7 @@ Training means building a model that can learn the relationships between feature
 
 ## Machine Learning Techniques
 
-Depending on the problem that we are solving, ML techniques are grouped into four major categories as shown in Figure 1.
-
-Three types of machine learning algorithms, unsupervised, supervised, and reinforcement learning.
-
+Depending on the problem that we are solving, ML techniques are grouped into three major categories: unsupervised, supervised, and reinforcement learning.
 
 ### Unsupervised Learning
 
@@ -103,14 +100,14 @@ A practical application of unsupervised ML is customer segmentation. Online mark
 
 Supervised learning involves predicting the target value or the label for a given feature vector. Hence, we have a dataset of cases with a target value. Supervised learning has more applications than unsupervised learning, we can group applications of supervised learning into categories as Classification and Regression
 
-Class Prediction (Classification) problem involves predicting the class label for a given feature vector. In classification problems, we try to make predictions such as:
+**Class Prediction (Classification)** problem involves predicting the class label for a given feature vector. In classification problems, we try to make predictions such as:
 
 - Is an incoming email spam or not?
 - Is a website malicious or not?
 - What is the disease?
 - Is this an image of a traffic sign or not?
 
-Numerical Prediction (Regression) problems have continuous target variables. We try to make predictions such as:
+**Numerical Prediction (Regression)** problems have continuous target variables. We try to make predictions such as:
 
 - What will be the price of stock next year?
 - What is the failure probability of a component?

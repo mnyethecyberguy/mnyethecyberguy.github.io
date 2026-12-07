@@ -12,7 +12,11 @@ tags:
 
 :lucide-link: [CSA Software-Defined Perimeter (SDP) Specification v2.0](https://cloudsecurityalliance.org/artifacts/software-defined-perimeter-zero-trust-specification-v2)
 
+:lucide-link: [CSA Software-Defined Perimeter (SDP) Architecture Guide v3](https://cloudsecurityalliance.org/artifacts/software-defined-perimeter-architecture-guide-v3)
+
 :lucide-link: [CSA Software-Defined Perimeter (SDP) and Zero Trust](https://cloudsecurityalliance.org/artifacts/software-defined-perimeter-and-zero-trust)
+
+:lucide-link: [CSA Map the Transaction Flows for Zero Trust](https://cloudsecurityalliance.org/artifacts/map-the-transaction-flows-for-zero-trust)
 
 :lucide-link: [NIST NCCoE Implementing a Zero Trust Architecture](https://www.nccoe.nist.gov/projects/implementing-zero-trust-architecture)
 
