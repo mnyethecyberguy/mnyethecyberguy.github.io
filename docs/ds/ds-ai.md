@@ -31,7 +31,7 @@ In addition to facts, a human expert will apply a set of rules to make decisions
 
 Prolog was one of the first programming languages to build knowledge-driven AI applications. The following is a simple Prolog code for shape recognition. The first part of the code lists facts about shapes. For example, `numofsides(circle,1)` means circle has 1 sides. Prolog allows us to define our facts freely as long as we are consistent. The second part of the code has the rules. For example, `isoval(X) :- numofcorners(X, 0), numofsides(X,1)` means that if the number of corners and the number of sides of shape X is zero, then shape X is an oval. Again, `isoval()` is something that we define.
 
-`_` is used for used as the anonymous variable.  It matches any value, whether Prolog needs or not. You are telling Prolog: “I don’t care what this value is, and I won’t use it later.” For example, `aspectratio(elipse, _)` means the ellipse has some ratio, but we don’t care which
+`_` is used as the anonymous variable.  It matches any value, whether Prolog needs or not. You are telling Prolog: “I don’t care what this value is, and I won’t use it later.” For example, `aspectratio(elipse, _)` means the ellipse has some ratio, but we don’t care which
 
 ```py
 /*facts*/

@@ -11,15 +11,15 @@ Data mining is the process of extracting new information from a large dataset us
 
 ## Big Data
 
-Big data is complex, mostly unstructured, and has many dimensions.  Therefore, classical statistical methods are not always adequate to process and analyze big data. Big data is different than small data in terms of 4Vs:
+Big data is complex, mostly unstructured, and has many dimensions. Therefore, classical statistical methods are not always adequate to process and analyze big data. Big data is different than small data in terms of 4Vs:
 
-**Volume:** The quantity of generated and stored data.  The amount of data generated has exponentially increased since 1980.  International Data Group predicts that there will be 163 zettabytes (270) of data by 2025.
+**Volume:** The quantity of generated and stored data. The amount of data generated has exponentially increased since 1980. International Data Corporation predicts that there will be 393 zettabytes of data per year by 2028.
 
-**Variety:** Big data come from multiple sources, including numbers, text, images, audio, and video.  Today, an average person involves in 601 data-driven interactions per day, and this number is expected to increase 10-fold in the next decade.
+**Variety:** Big data come from multiple sources, including numbers, text, images, audio, and video. Today, an average person involves in 601 data-driven interactions per day, and this number is expected to increase 10-fold in the next decade.
 
-**Velocity:** Big data are being generated continuously.  For example,  smartphones and fitness trackers continuously collect data about an individual’s daily activities. 
+**Velocity:** Big data are being generated continuously. For example, smartphones and fitness trackers continuously collect data about an individual’s daily activities. 
 
-**Veracity:** Data veracity is about data accuracy and trustworthiness.  Big data are messy, many include many biases and falsified facts. 
+**Veracity:** Data veracity is about data accuracy and trustworthiness. Big data are messy, many include many biases and falsified facts. 
 
 ## Data Mining Tasks
 

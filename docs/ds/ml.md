@@ -9,9 +9,7 @@ tags:
 
 Machine Learning (ML) is the process of building a mathematical model based on the available data to make predictions or decisions without being explicitly programmed to do so. We made this distinction in the previous section while comparing Expert Systems with Machine Learning. We program decision rules and known facts in a computer code to build an Expert System, and we train machine learning models to learn the complex relationship between its input and output variables. In this sense, a machine learning model is more like a black-box, to which we plug in some variables and get an output, and we are not concerned about what is going on inside the black-box as long as we know that it provides the correct output. The following figure illustrates the overall process of machine learning.
 
-
-
-
+![Machine Learning Process](../assets/images/ml-process.png)
 
 ## Terminology
 
@@ -22,7 +20,7 @@ We will use Y to denote a target variable.
 
 ### Feature
 
-A feature is an important, measurable attribute of an object or concept that helps us define the object. For example, the features of a 2D shape include the number of sides, the number of corners, the aspect ratio, and whether it is symmetric or not. We will use xd to denote the value of a feature d.  If an object has D number of features, and we usually represent these features together as $X=[x1,x2,x3,…,xD]$, which is called a feature vector (the bold font indicates that a variable is a vector or matrix).
+A feature is an important, measurable attribute of an object or concept that helps us define the object. For example, the features of a 2D shape include the number of sides, the number of corners, the aspect ratio, and whether it is symmetric or not. We will use xd to denote the value of a feature d.  If an object has D number of features, and we usually represent these features together as $X=[x_1,x_2,x_3,…,x_D]$, which is called a feature vector (the bold font indicates that a variable is a vector or matrix).
 
 The performance of an ML algorithm highly depends on the selection and representation of features. There could be many different ways to describe an object and encode it on the computer. Identifying which features to use and how to describe them require experience and creativity.
 
@@ -31,7 +29,7 @@ The performance of an ML algorithm highly depends on the selection and represent
 A case or data point is a unique observation or sample of an object that we try to predict. We know all features of a case, but we may have a target value or not. A dataset will have N cases, and we will use Xi to denote the feature vector and yi to denote the true target value of the ith case in the dataset. The prediction of the target value for the ith case is shown as follows:
 
 $$
-y′i=f([x1i,x2i,x3i,…,xDi])
+y^′i=f([x_1i,x_2i,x_3i,…,x_Di])
 $$
  
 
@@ -40,13 +38,13 @@ $$
 A model defines the relationship between the features and target values. We usually denote a model using a function notation f as follows
 
 $$
-Y′=f([x1,x2,x3,…,xD])
+Y^′=f([x_1,x_2,x_3,…,x_D])
 $$
 
-Sometimes, we will use vector notation $X=[x1,x2,x3,…,xD]$ as follows
+Sometimes, we will use vector notation $X=[x_1,x_2,x_3,…,x_D]$ as follows
 
 $$
-Y′=f(X)
+Y^′=f(X)
 $$
 
 which means that for a given feature vector X, model f predicts target Y. Note that apostrophe (‘) indicates that Y′ is a predicted value, not the actual one.
@@ -56,7 +54,7 @@ which means that for a given feature vector X, model f predicts target Y. Note t
 Error is the difference between the true target value Y and predicted target value Y′ for a given feature vector X. We usually use the squared error as follows:
 
 $$
-E=(Y−Y′)2
+\text{E} = (Y−Y^′)^2
 $$
 
 ### Loss
@@ -64,13 +62,13 @@ $$
 Loss is a measure of how poorly the model predicted a case. A loss of zero means perfect prediction, and a large loss means that the model performs poorly. We usually use Mean Square Error (MSE), which is the average squared prediction error over the whole dataset, to indicate the overall performance of a model. MSE is calculated by summing up all squared errors for individual cases and then dividing it by the number of cases as shown below.
 
 $$
-MSE=1N∑i=1N(yi−f(Xi))2
+\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_i - f(x_i))^2
 $$
 
 We can also write MSE as follows:
 
 $$
-MSE=1N∑i=1N(yi−y′i)2
+\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_i - \hat{y}_i)^2
 $$
 
 Python’s `sklearn.metrics` module provides functions to calculate various loss functions. For example, the following code demonstrates how to calculate the mse for the two vectors of true and predicted target values.
