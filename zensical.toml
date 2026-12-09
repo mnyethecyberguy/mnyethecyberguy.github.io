@@ -107,7 +107,7 @@ nav = [
     { "AWS" = "resources/aws.md" },
     { "Azure" = "resources/azure.md" },
     { "Google Cloud" = "resources/gcp.md" },
-    { "References" = "resources/references.md" },
+    { "MITRE" = "resources/mitre.md" },
   ] },
 ]
 

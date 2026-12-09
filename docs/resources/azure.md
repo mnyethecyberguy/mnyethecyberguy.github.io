@@ -11,6 +11,8 @@ tags:
 
 :lucide-link: [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
 
+:lucide-link: [SANS Secure Service Configuration in AWS, Azure, and GCP Poster](https://www.sans.org/posters/secure-service-configuration-in-aws-azure-gcp/)
+
 ## :lucide-terminal: Security Benchmarks
 
 :lucide-link: [CIS Microsoft Azure Benchmarks](https://www.cisecurity.org/benchmark/azure/)

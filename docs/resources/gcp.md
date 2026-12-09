@@ -11,6 +11,8 @@ tags:
 
 :lucide-link: [Google Cloud Well-Architected Framework](https://cloud.google.com/architecture/framework)
 
+:lucide-link: [SANS Secure Service Configuration in AWS, Azure, and GCP Poster](https://www.sans.org/posters/secure-service-configuration-in-aws-azure-gcp/)
+
 ## :lucide-terminal: Security Benchmarks
 
 :lucide-link: [CIS Google Cloud Computing Platform Benchmarks](https://www.cisecurity.org/benchmark/google_cloud_computing_platform/)
