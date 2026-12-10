@@ -1,7 +1,8 @@
 ---
-icon: lucide/shield-check
+icon: zen/mitre
 tags:
-  - Zero Trust
+  - MITRE
+  - Security Architecture
 ---
 
 # MITRE Resources
