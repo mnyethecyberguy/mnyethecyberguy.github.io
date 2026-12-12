@@ -9,7 +9,7 @@ tags:
 
 Machine Learning (ML) is the process of building a mathematical model based on the available data to make predictions or decisions without being explicitly programmed to do so. We made this distinction in the previous section while comparing Expert Systems with Machine Learning. We program decision rules and known facts in a computer code to build an Expert System, and we train machine learning models to learn the complex relationship between its input and output variables. In this sense, a machine learning model is more like a black-box, to which we plug in some variables and get an output, and we are not concerned about what is going on inside the black-box as long as we know that it provides the correct output. The following figure illustrates the overall process of machine learning.
 
-![Machine Learning Process](../assets/images/ml-process.png)
+![Machine Learning Process](../assets/images/ml-process-overview.png)
 
 ## Terminology
 

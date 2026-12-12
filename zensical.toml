@@ -35,6 +35,10 @@ nav = [
       { "Data Manipulation" = "ds/data-manipulation.md" },
       { "Dataframes" = "ds/dataframes.md" },
       { "Reading CSV Files" = "ds/csv.md" },
+      { "Indexing and Selecting Data" = "ds/index-select.md" },
+      { "Filtering and Searching" = "ds/filter-search.md" },
+      { "Handling Dates" = "ds/dates.md" },
+      { "GroupBy and Aggregate" = "ds/group-by.md" },
     ] },
     { "Visualization" = [
       { "Visualization" = "ds/visualization.md" },
@@ -42,6 +46,8 @@ nav = [
       { "Exploratory Analysis" = "ds/exploratory.md" },
       { "Discovering Relationships" = "ds/relationships.md" },
       { "Time Series Plots" = "ds/time-series.md" },
+      { "Making Comparisons" = "ds/comparisons.md" },
+      { "Plotting Spatial Data" = "ds/spatial.md" },
     ] },
     { "Preprocessing" = [
       { "Data Preprocessing" = "ds/preprocessing.md" },
